@@ -1,0 +1,12 @@
+{
+  "name": "csv-hisobot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSV jadvaldan sodda statistik hisobot yaratuvchi JavaScript CLI",
+  "main": "csvHisobot.js",
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}
