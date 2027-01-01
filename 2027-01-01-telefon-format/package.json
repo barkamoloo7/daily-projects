@@ -1,0 +1,7 @@
+{
+  "name": "telefon-format",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telefon raqamlarini tozalash va tekshirish uchun Python CLI",
+  "scripts": { "test": "python -m unittest -v", "start": "python telefon_format.py" }
+}
