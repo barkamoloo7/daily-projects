@@ -1,0 +1,9 @@
+{
+  "name": "tadbir-reja",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tadbirlar vaqtida to‘qnashuvlarni topuvchi JavaScript CLI",
+  "main": "reja.js",
+  "scripts": { "start": "node cli.js", "test": "node --test" },
+  "engines": { "node": ">=18" }
+}
